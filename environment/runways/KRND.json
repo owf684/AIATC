@@ -1,0 +1,48 @@
+{
+  "icao": "KRND",
+  "airport_name": "Randolph Air Force Base",
+  "atis": {
+    "code": "B",
+    "wind": "150 at 10",
+    "altimeter": "29.92"
+  },
+  "frequencies": {
+    "atis":      { "freq": "290.525", "voice": "am_adam" },
+    "ground":    { "freq": "119.65", "voice": "am_eric" },
+    "tower":     { "freq": "275.8", "voice": "am_michael" },
+    "departure": { "freq": "127.1", "voice": "af_bella" },
+    "approach":  { "freq": "124.45", "voice": "af_nova" }
+  },
+  "runways": {
+    "15L": { "heading": 152, "length": 8351, "width": 200, "active": true,  "ils": false },
+    "15R": { "heading": 152, "length": 8352,  "width": 200, "active": true,  "ils": false },
+    "33L": { "heading": 332, "length": 8352,  "width": 200, "active": true, "ils": false },
+    "33R": { "heading": 332, "length": 8351, "width": 200, "active": true, "ils": true }
+  },
+  "taxiways": ["Alpha", "Bravo", "Charlie", "Delta", "Echo", "Foxtrot", "Golf" ],
+  "departure_procedures": [
+    {
+      "name": "ALAMO TWO",
+      "runways": ["15L", "15R"],
+      "initial_altitude": 5000,
+      "route": "Climb runway heading to 1500, then direct ALAMO."
+    }
+  ],
+  "standard_terminal_arrival_routes": [
+    {
+      "name": "BEXAR ONE",
+      "runways": ["15L", "15R"],
+      "expect_altitude": 8000,
+      "route": "Via BEXAR transition, descend via the arrival."
+    }
+  ],
+  "instrument_approach_procedures": [
+    {
+      "name": "ILS RWY 15L",
+      "spoken_name": "I L S runway one five left",
+      "runway": "15L",
+      "final_approach_fix_alt": 3000,
+      "route": "Vectors to final, maintain 3000 until established."
+    }
+  ]
+}
